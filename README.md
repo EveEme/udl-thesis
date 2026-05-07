@@ -9,7 +9,7 @@ This codebase include:
 - plotting utilities to recreate the plots
 
 ## Setup
-Create virtual environment for `uld` and then use one of the commands:
+Create virtual environment for `udl` and then use one of the commands:
 - `python -m pip install .`
 - `python -m pip install -e '.[dev]'` 
 
